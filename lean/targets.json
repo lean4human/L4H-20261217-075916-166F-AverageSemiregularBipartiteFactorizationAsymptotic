@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-075916-166F-AverageSemiregularBipartiteFactorizationAsymptotic",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c0014afa9501833b018909085c1b792ef176708aef8557df5c72020dd37783da",
+      "source": {
+        "revision": "d07de47162cee201ee580dd9a0a027a90000018d",
+        "path": "README.md",
+        "sha256": "7247943411a2ad1ec8e806530147098968c85a675b5f26bacb768b29d3cd8edf",
+        "authors": [
+          "Mahdieh Hasheminezhad",
+          "Brendan D. McKay"
+        ],
+        "locator": "arXiv:2206.12793v2, p. 3, Conjecture 1.4 and its expanded multinomial formula.",
+        "prior_credit": "Hasheminezhad and McKay posed the general conjecture and identified cases covered by their enumeration theorems. The later work of Mineev and Devin and of Mejia estimates the Latin rectangle count for the specialization with perfect-matching factors."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each sufficiently large integer $n$, let $m=m(n)$ and $k=k(n)$. Prescribe positive factor densities $\\lambda_1,\\ldots,\\lambda_k$ with total density $\\lambda=\\sum_{i=1}^{k}\\lambda_i\\le 1$. The densities may vary with $n$. Write $a_i=\\lambda_i n$ and $b_i=\\lambda_i m$ for the two degrees of factor $i$, and write $a=\\sum_{i=1}^{k}a_i$ and $b=\\sum_{i=1}^{k}b_i$.\n\nChoose a graph uniformly from the bipartite graphs on fixed labelled parts of sizes $m$ and $n$ having degree $a$ at every vertex of the first part and degree $b$ at every vertex of the second part. Let $A_n$ be the average number of ways to partition its edges into $k$ spanning semiregular subgraphs indexed by $i$, with degrees $a_i$ and $b_i$ on the two parts. The normalizer is\n\n$$\nQ(m,n;a_1,\\ldots,a_k;b_1,\\ldots,b_k)\n=\n\\frac{\n  \\left(\\dfrac{a!}{\\prod_{i=1}^{k}a_i!}\\right)^m\n  \\left(\\dfrac{b!}{\\prod_{i=1}^{k}b_i!}\\right)^n\n}{\n  \\dfrac{(ma)!}{\\prod_{i=1}^{k}(ma_i)!}\n}\n\\left(1-\\frac{1}{m}\\right)^{(k-1)(m-1)/2}.\n$$\n\nThe conjecture asserts that as $n\\to\\infty$, $A_n/Q(m,n;a_1,\\ldots,a_k;b_1,\\ldots,b_k)\\to 1$.",
+          "title": "Hasheminezhad and McKay’s conjecture on the average number of semiregular factorizations of a bipartite graph",
+          "value": "The conjecture predicts the mean number of spanning semiregular decompositions of a uniformly chosen biregular bipartite graph for every compatible choice of factor densities in the stated asymptotic regime."
+        },
+        "zh": {
+          "statement": "对每个充分大的整数 $n$，令 $m=m(n)$、$k=k(n)$。规定正的因子密度 $\\lambda_1,\\ldots,\\lambda_k$，总密度为 $\\lambda=\\sum_{i=1}^{k}\\lambda_i\\le 1$。这些密度可以随 $n$ 变化。记 $a_i=\\lambda_i n$、$b_i=\\lambda_i m$ 为第 $i$ 个因子在两侧的度数，记 $a=\\sum_{i=1}^{k}a_i$、$b=\\sum_{i=1}^{k}b_i$。\n\n在两侧分别有 $m$ 和 $n$ 个固定带标签顶点的二部图中，从第一侧每个顶点的度均为 $a$、第二侧每个顶点的度均为 $b$ 的图里均匀随机选取一张图。记 $A_n$ 为将所选图的边划分成 $k$ 个生成半正则子图的平均方案数。按 $i$ 编号的子图在两侧的度数分别为 $a_i$ 和 $b_i$。归一化因子为\n\n$$\nQ(m,n;a_1,\\ldots,a_k;b_1,\\ldots,b_k)\n=\n\\frac{\n  \\left(\\dfrac{a!}{\\prod_{i=1}^{k}a_i!}\\right)^m\n  \\left(\\dfrac{b!}{\\prod_{i=1}^{k}b_i!}\\right)^n\n}{\n  \\dfrac{(ma)!}{\\prod_{i=1}^{k}(ma_i)!}\n}\n\\left(1-\\frac{1}{m}\\right)^{(k-1)(m-1)/2}.\n$$\n\n猜想断言，当 $n\\to\\infty$ 时，$A_n/Q(m,n;a_1,\\ldots,a_k;b_1,\\ldots,b_k)\\to 1$。",
+          "title": "Hasheminezhad 与 McKay 的半正则二部图平均因子分解数猜想",
+          "value": "该猜想给出在所述渐近范围内，对任意相容的因子密度，均匀选取的半正则二部图的生成半正则分解数均值的预测。"
+        }
+      }
+    }
+  }
 }
